@@ -1,0 +1,53 @@
+ <!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>이미지 넣기</title>
+</head>
+<body>
+
+<img src="1.png" alt="동물 그림" width="1300">
+  <br><br><br><br><br><br><br><br><br><br><br><br>
+ <br><br><br><br><br><br><br><br><br><br><br><br>
+ 
+  <img src="카라확장.png" alt="동물 그림" width="1300">
+
+ <br><br><br><br><br><br><br><br><br><br><br><br>
+ <br><br><br><br><br><br><br><br><br><br><br><br>
+   
+  <img src="뜨르확장.png" alt="소라 그림" width="1300">
+
+<br><br><br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br><br><br>
+  <img src="트르확장.png" alt="조개 그림" width="1300">
+
+<br><br><br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br><br><br>
+ 
+  <img src="너르확장.png" alt="돌고래 그림" width="1300">
+ 
+<br><br><br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br><br><br>
+ 
+
+<img src="뿌르확장.png" alt="돌고래 그림" width="1300">
+
+<br><br><br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br><br><br>
+ 
+ <img src="모르확장.png" alt="돌고래 그림" width="1300">
+
+ <br><br><br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br><br><br>
+ 
+
+ <img src="꾸르확장.png" alt="돌고래 그림" width="1300">
+
+<br><br><br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br><br><br>
+ 
+
+ <img src="피르확장.png"  width="1300">
+ 
+</body>
+</html>
